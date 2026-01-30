@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.form-container {
+    background: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, select, button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+.job-card {
+    background: white;
+    width: 300px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 6px;
+}
+.filter-container button {
+    margin: 5px;
+    padding: 6px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.progress-bar {
+    width: 300px;
+    height: 20px;
+    background: #ddd;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: green;
+    border-radius: 10px;
+}
+
